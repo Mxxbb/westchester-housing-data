@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-23T04:03:36Z",
+  "generated_at": "2026-11-30T04:03:26Z",
   "towns": {
     "Ardsley": {
       "current": {
-        "listing_count": 14,
-        "median_price": 1322500.0,
-        "avg_price": 1283509.2857142857,
-        "min_price": 425000.0,
+        "listing_count": 11,
+        "median_price": 815000.0,
+        "avg_price": 1162648.1818181819,
+        "min_price": 400000.0,
         "max_price": 2550000.0,
-        "median_ppsqft": 451.5,
-        "median_dom": 66.5
+        "median_ppsqft": 440.0,
+        "median_dom": 68.0
       },
       "history": [
         {
@@ -71,18 +71,23 @@
           "date": "2026-11-22",
           "median_price": 1322500.0,
           "listing_count": 14
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 815000.0,
+          "listing_count": 11
         }
       ]
     },
     "Bedford": {
       "current": {
-        "listing_count": 9,
-        "median_price": 2750000.0,
-        "avg_price": 3170888.888888889,
+        "listing_count": 10,
+        "median_price": 1739500.0,
+        "avg_price": 2893300.0,
         "min_price": 339000.0,
         "max_price": 8750000.0,
         "median_ppsqft": 535.5,
-        "median_dom": 74.0
+        "median_dom": 70.0
       },
       "history": [
         {
@@ -144,18 +149,23 @@
           "date": "2026-11-22",
           "median_price": 2750000.0,
           "listing_count": 9
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1739500.0,
+          "listing_count": 10
         }
       ]
     },
     "Blind Brook-Rye": {
       "current": {
-        "listing_count": 18,
-        "median_price": 1222500.0,
-        "avg_price": 1205022.2222222222,
+        "listing_count": 15,
+        "median_price": 1375000.0,
+        "avg_price": 1252026.6666666667,
         "min_price": 49900.0,
         "max_price": 2650000.0,
-        "median_ppsqft": 520.0,
-        "median_dom": 73.0
+        "median_ppsqft": 493.5,
+        "median_dom": 80.0
       },
       "history": [
         {
@@ -217,17 +227,22 @@
           "date": "2026-11-22",
           "median_price": 1222500.0,
           "listing_count": 18
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1375000.0,
+          "listing_count": 15
         }
       ]
     },
     "Briarcliff Manor": {
       "current": {
-        "listing_count": 26,
-        "median_price": 1587000.0,
-        "avg_price": 1869901.6153846155,
-        "min_price": 175000.0,
+        "listing_count": 25,
+        "median_price": 1125000.0,
+        "avg_price": 1686397.68,
+        "min_price": 167500.0,
         "max_price": 6950000.0,
-        "median_ppsqft": 465.0,
+        "median_ppsqft": 463.5,
         "median_dom": 66.0
       },
       "history": [
@@ -290,18 +305,23 @@
           "date": "2026-11-22",
           "median_price": 1587000.0,
           "listing_count": 26
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1125000.0,
+          "listing_count": 25
         }
       ]
     },
     "Bronxville": {
       "current": {
-        "listing_count": 101,
-        "median_price": 399000.0,
-        "avg_price": 959815.0198019802,
-        "min_price": 134900.0,
+        "listing_count": 96,
+        "median_price": 392000.0,
+        "avg_price": 1012819.9791666666,
+        "min_price": 79900.0,
         "max_price": 14000000.0,
-        "median_ppsqft": 375.5,
-        "median_dom": 76.5
+        "median_ppsqft": 369.0,
+        "median_dom": 86.5
       },
       "history": [
         {
@@ -363,18 +383,23 @@
           "date": "2026-11-22",
           "median_price": 399000.0,
           "listing_count": 101
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 392000.0,
+          "listing_count": 96
         }
       ]
     },
     "Byram Hills": {
       "current": {
-        "listing_count": 28,
-        "median_price": 1847500.0,
-        "avg_price": 2282285.714285714,
+        "listing_count": 23,
+        "median_price": 2250000.0,
+        "avg_price": 2424347.8260869565,
         "min_price": 895000.0,
         "max_price": 5400000.0,
-        "median_ppsqft": 542.5,
-        "median_dom": 83.0
+        "median_ppsqft": 520.0,
+        "median_dom": 72.0
       },
       "history": [
         {
@@ -436,18 +461,23 @@
           "date": "2026-11-22",
           "median_price": 1847500.0,
           "listing_count": 28
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 2250000.0,
+          "listing_count": 23
         }
       ]
     },
     "Chappaqua": {
       "current": {
-        "listing_count": 19,
-        "median_price": 1599000.0,
-        "avg_price": 1627526.3157894737,
+        "listing_count": 18,
+        "median_price": 1632000.0,
+        "avg_price": 1691611.111111111,
         "min_price": 649000.0,
         "max_price": 3088000.0,
-        "median_ppsqft": 524.0,
-        "median_dom": 60.0
+        "median_ppsqft": 530.0,
+        "median_dom": 61.0
       },
       "history": [
         {
@@ -509,18 +539,23 @@
           "date": "2026-11-22",
           "median_price": 1599000.0,
           "listing_count": 19
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1632000.0,
+          "listing_count": 18
         }
       ]
     },
     "Croton-Harmon": {
       "current": {
-        "listing_count": 43,
-        "median_price": 759999.0,
-        "avg_price": 970353.4186046511,
+        "listing_count": 40,
+        "median_price": 779499.5,
+        "avg_price": 991029.95,
         "min_price": 20000.0,
         "max_price": 4395000.0,
-        "median_ppsqft": 431.5,
-        "median_dom": 66.0
+        "median_ppsqft": 423.0,
+        "median_dom": 72.5
       },
       "history": [
         {
@@ -582,18 +617,23 @@
           "date": "2026-11-22",
           "median_price": 759999.0,
           "listing_count": 43
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 779499.5,
+          "listing_count": 40
         }
       ]
     },
     "Dobbs Ferry": {
       "current": {
-        "listing_count": 34,
-        "median_price": 1248500.0,
-        "avg_price": 1424342.3529411764,
+        "listing_count": 31,
+        "median_price": 1298000.0,
+        "avg_price": 1437749.6451612904,
         "min_price": 274500.0,
         "max_price": 4995000.0,
-        "median_ppsqft": 621.5,
-        "median_dom": 75.0
+        "median_ppsqft": 618.0,
+        "median_dom": 82.0
       },
       "history": [
         {
@@ -655,18 +695,23 @@
           "date": "2026-11-22",
           "median_price": 1248500.0,
           "listing_count": 34
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1298000.0,
+          "listing_count": 31
         }
       ]
     },
     "Eastchester": {
       "current": {
-        "listing_count": 46,
+        "listing_count": 39,
         "median_price": 449000.0,
-        "avg_price": 577267.7826086957,
+        "avg_price": 601072.2307692308,
         "min_price": 160000.0,
         "max_price": 1875000.0,
-        "median_ppsqft": 415.5,
-        "median_dom": 67.5
+        "median_ppsqft": 417.0,
+        "median_dom": 76.0
       },
       "history": [
         {
@@ -728,18 +773,23 @@
           "date": "2026-11-22",
           "median_price": 449000.0,
           "listing_count": 46
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 449000.0,
+          "listing_count": 39
         }
       ]
     },
     "Edgemont": {
       "current": {
-        "listing_count": 24,
-        "median_price": 1092500.0,
-        "avg_price": 1403367.0,
+        "listing_count": 23,
+        "median_price": 1100000.0,
+        "avg_price": 1403774.2608695652,
         "min_price": 198808.0,
         "max_price": 4995000.0,
-        "median_ppsqft": 467.5,
-        "median_dom": 63.0
+        "median_ppsqft": 533.0,
+        "median_dom": 72.0
       },
       "history": [
         {
@@ -801,18 +851,23 @@
           "date": "2026-11-22",
           "median_price": 1092500.0,
           "listing_count": 24
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1100000.0,
+          "listing_count": 23
         }
       ]
     },
     "Elmsford": {
       "current": {
-        "listing_count": 14,
+        "listing_count": 12,
         "median_price": 599500.0,
-        "avg_price": 556671.2857142857,
+        "avg_price": 571533.25,
         "min_price": 124000.0,
         "max_price": 869000.0,
-        "median_ppsqft": 433.0,
-        "median_dom": 54.0
+        "median_ppsqft": 426.0,
+        "median_dom": 61.0
       },
       "history": [
         {
@@ -874,18 +929,23 @@
           "date": "2026-11-22",
           "median_price": 599500.0,
           "listing_count": 14
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 599500.0,
+          "listing_count": 12
         }
       ]
     },
     "Greenburgh": {
       "current": {
-        "listing_count": 68,
-        "median_price": 499949.5,
-        "avg_price": 584727.3676470588,
+        "listing_count": 62,
+        "median_price": 494999.5,
+        "avg_price": 576426.7903225806,
         "min_price": 129000.0,
         "max_price": 2000000.0,
         "median_ppsqft": 375.0,
-        "median_dom": 65.5
+        "median_dom": 72.0
       },
       "history": [
         {
@@ -947,18 +1007,23 @@
           "date": "2026-11-22",
           "median_price": 499949.5,
           "listing_count": 68
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 494999.5,
+          "listing_count": 62
         }
       ]
     },
     "Harrison": {
       "current": {
-        "listing_count": 62,
-        "median_price": 1935000.0,
-        "avg_price": 3058153.1774193547,
+        "listing_count": 61,
+        "median_price": 1649000.0,
+        "avg_price": 3017139.295081967,
         "min_price": 189000.0,
         "max_price": 28500000.0,
-        "median_ppsqft": 497.0,
-        "median_dom": 68.0
+        "median_ppsqft": 498.0,
+        "median_dom": 72.0
       },
       "history": [
         {
@@ -1020,18 +1085,23 @@
           "date": "2026-11-22",
           "median_price": 1935000.0,
           "listing_count": 62
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1649000.0,
+          "listing_count": 61
         }
       ]
     },
     "Hastings-on-Hudson": {
       "current": {
         "listing_count": 16,
-        "median_price": 1222500.0,
-        "avg_price": 1175787.5,
+        "median_price": 1097250.0,
+        "avg_price": 1146068.75,
         "min_price": 329000.0,
         "max_price": 2547600.0,
-        "median_ppsqft": 504.0,
-        "median_dom": 78.5
+        "median_ppsqft": 506.0,
+        "median_dom": 93.0
       },
       "history": [
         {
@@ -1093,18 +1163,23 @@
           "date": "2026-11-22",
           "median_price": 1222500.0,
           "listing_count": 16
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1097250.0,
+          "listing_count": 16
         }
       ]
     },
     "Hendrick Hudson": {
       "current": {
-        "listing_count": 13,
+        "listing_count": 11,
         "median_price": 675000.0,
-        "avg_price": 694680.7692307692,
+        "avg_price": 710531.8181818182,
         "min_price": 250000.0,
         "max_price": 1200000.0,
         "median_ppsqft": 351.5,
-        "median_dom": 69.0
+        "median_dom": 66.0
       },
       "history": [
         {
@@ -1166,18 +1241,23 @@
           "date": "2026-11-22",
           "median_price": 675000.0,
           "listing_count": 13
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 675000.0,
+          "listing_count": 11
         }
       ]
     },
     "Irvington": {
       "current": {
-        "listing_count": 27,
-        "median_price": 1450000.0,
-        "avg_price": 1908148.0740740742,
-        "min_price": 250000.0,
+        "listing_count": 24,
+        "median_price": 1474500.0,
+        "avg_price": 1933749.9166666667,
+        "min_price": 315000.0,
         "max_price": 9750000.0,
         "median_ppsqft": 484.0,
-        "median_dom": 50.5
+        "median_dom": 55.0
       },
       "history": [
         {
@@ -1239,18 +1319,23 @@
           "date": "2026-11-22",
           "median_price": 1450000.0,
           "listing_count": 27
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1474500.0,
+          "listing_count": 24
         }
       ]
     },
     "Katonah-Lewisboro": {
       "current": {
         "listing_count": 28,
-        "median_price": 1087000.0,
-        "avg_price": 2182500.0,
+        "median_price": 1037000.0,
+        "avg_price": 2034464.2857142857,
         "min_price": 550000.0,
         "max_price": 9995000.0,
         "median_ppsqft": 467.0,
-        "median_dom": 50.5
+        "median_dom": 53.5
       },
       "history": [
         {
@@ -1312,18 +1397,23 @@
           "date": "2026-11-22",
           "median_price": 1087000.0,
           "listing_count": 28
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1037000.0,
+          "listing_count": 28
         }
       ]
     },
     "Lakeland": {
       "current": {
-        "listing_count": 55,
-        "median_price": 649000.0,
-        "avg_price": 631965.8181818182,
+        "listing_count": 56,
+        "median_price": 634500.0,
+        "avg_price": 632109.2857142857,
         "min_price": 75000.0,
         "max_price": 1295222.0,
-        "median_ppsqft": 334.0,
-        "median_dom": 64.0
+        "median_ppsqft": 340.0,
+        "median_dom": 69.5
       },
       "history": [
         {
@@ -1385,18 +1475,23 @@
           "date": "2026-11-22",
           "median_price": 649000.0,
           "listing_count": 55
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 634500.0,
+          "listing_count": 56
         }
       ]
     },
     "Mamaroneck": {
       "current": {
-        "listing_count": 37,
-        "median_price": 678888.0,
-        "avg_price": 1328126.6756756757,
+        "listing_count": 36,
+        "median_price": 678444.0,
+        "avg_price": 1334880.1944444445,
         "min_price": 89000.0,
         "max_price": 15995000.0,
-        "median_ppsqft": 444.0,
-        "median_dom": 70.5
+        "median_ppsqft": 443.0,
+        "median_dom": 76.0
       },
       "history": [
         {
@@ -1458,18 +1553,23 @@
           "date": "2026-11-22",
           "median_price": 678888.0,
           "listing_count": 37
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 678444.0,
+          "listing_count": 36
         }
       ]
     },
     "Mount Pleasant": {
       "current": {
-        "listing_count": 10,
-        "median_price": 989250.0,
-        "avg_price": 1172229.9,
+        "listing_count": 12,
+        "median_price": 964000.0,
+        "avg_price": 1078524.8333333333,
         "min_price": 599999.0,
         "max_price": 2600000.0,
         "median_ppsqft": 467.0,
-        "median_dom": 88.5
+        "median_dom": 49.0
       },
       "history": [
         {
@@ -1531,18 +1631,23 @@
           "date": "2026-11-22",
           "median_price": 989250.0,
           "listing_count": 10
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 964000.0,
+          "listing_count": 12
         }
       ]
     },
     "Mount Vernon": {
       "current": {
-        "listing_count": 191,
-        "median_price": 639000.0,
-        "avg_price": 617177.8167539267,
+        "listing_count": 190,
+        "median_price": 634500.0,
+        "avg_price": 615000.8,
         "min_price": 79500.0,
         "max_price": 2200000.0,
-        "median_ppsqft": 252.0,
-        "median_dom": 82.0
+        "median_ppsqft": 254.0,
+        "median_dom": 81.5
       },
       "history": [
         {
@@ -1604,18 +1709,23 @@
           "date": "2026-11-22",
           "median_price": 639000.0,
           "listing_count": 191
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 634500.0,
+          "listing_count": 190
         }
       ]
     },
     "New Rochelle": {
       "current": {
-        "listing_count": 177,
-        "median_price": 660000.0,
-        "avg_price": 874160.8644067796,
+        "listing_count": 170,
+        "median_price": 681200.0,
+        "avg_price": 876773.3764705883,
         "min_price": 119000.0,
         "max_price": 15995000.0,
-        "median_ppsqft": 353.0,
-        "median_dom": 70.5
+        "median_ppsqft": 360.0,
+        "median_dom": 76.0
       },
       "history": [
         {
@@ -1677,17 +1787,22 @@
           "date": "2026-11-22",
           "median_price": 660000.0,
           "listing_count": 177
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 681200.0,
+          "listing_count": 170
         }
       ]
     },
     "North Salem": {
       "current": {
-        "listing_count": 20,
-        "median_price": 1697500.0,
-        "avg_price": 2464650.0,
+        "listing_count": 19,
+        "median_price": 1900000.0,
+        "avg_price": 2537789.4736842103,
         "min_price": 225000.0,
         "max_price": 12995000.0,
-        "median_ppsqft": 507.5,
+        "median_ppsqft": 508.0,
         "median_dom": 59.0
       },
       "history": [
@@ -1750,18 +1865,23 @@
           "date": "2026-11-22",
           "median_price": 1697500.0,
           "listing_count": 20
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1900000.0,
+          "listing_count": 19
         }
       ]
     },
     "Ossining": {
       "current": {
-        "listing_count": 64,
-        "median_price": 604500.0,
-        "avg_price": 755082.234375,
+        "listing_count": 60,
+        "median_price": 599000.0,
+        "avg_price": 782475.7,
         "min_price": 150000.0,
         "max_price": 2995000.0,
-        "median_ppsqft": 365.5,
-        "median_dom": 62.0
+        "median_ppsqft": 369.5,
+        "median_dom": 67.0
       },
       "history": [
         {
@@ -1823,18 +1943,23 @@
           "date": "2026-11-22",
           "median_price": 604500.0,
           "listing_count": 64
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 599000.0,
+          "listing_count": 60
         }
       ]
     },
     "Peekskill": {
       "current": {
-        "listing_count": 71,
-        "median_price": 400000.0,
-        "avg_price": 395293.04225352115,
+        "listing_count": 69,
+        "median_price": 399999.0,
+        "avg_price": 387866.7536231884,
         "min_price": 89000.0,
         "max_price": 1100000.0,
-        "median_ppsqft": 309.5,
-        "median_dom": 56.0
+        "median_ppsqft": 321.0,
+        "median_dom": 62.0
       },
       "history": [
         {
@@ -1896,18 +2021,23 @@
           "date": "2026-11-22",
           "median_price": 400000.0,
           "listing_count": 71
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 399999.0,
+          "listing_count": 69
         }
       ]
     },
     "Pelham": {
       "current": {
-        "listing_count": 17,
-        "median_price": 979000.0,
-        "avg_price": 1210647.0588235294,
+        "listing_count": 15,
+        "median_price": 699000.0,
+        "avg_price": 1007766.6666666666,
         "min_price": 219000.0,
         "max_price": 3250000.0,
-        "median_ppsqft": 548.0,
-        "median_dom": 45.0
+        "median_ppsqft": 378.0,
+        "median_dom": 52.0
       },
       "history": [
         {
@@ -1969,18 +2099,23 @@
           "date": "2026-11-22",
           "median_price": 979000.0,
           "listing_count": 17
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 699000.0,
+          "listing_count": 15
         }
       ]
     },
     "Pleasantville": {
       "current": {
-        "listing_count": 14,
-        "median_price": 949000.0,
-        "avg_price": 1155564.2857142857,
+        "listing_count": 12,
+        "median_price": 824500.0,
+        "avg_price": 1067491.6666666667,
         "min_price": 250000.0,
         "max_price": 2750000.0,
         "median_ppsqft": 467.0,
-        "median_dom": 71.0
+        "median_dom": 53.5
       },
       "history": [
         {
@@ -2042,18 +2177,23 @@
           "date": "2026-11-22",
           "median_price": 949000.0,
           "listing_count": 14
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 824500.0,
+          "listing_count": 12
         }
       ]
     },
     "Pocantico Hills": {
       "current": {
-        "listing_count": 25,
-        "median_price": 1775000.0,
-        "avg_price": 1786919.96,
-        "min_price": 799000.0,
-        "max_price": 3795000.0,
-        "median_ppsqft": 714.5,
-        "median_dom": 164.0
+        "listing_count": 26,
+        "median_price": 1762500.0,
+        "avg_price": 1845115.3461538462,
+        "min_price": 675000.0,
+        "max_price": 4400000.0,
+        "median_ppsqft": 711.0,
+        "median_dom": 133.5
       },
       "history": [
         {
@@ -2115,18 +2255,23 @@
           "date": "2026-11-22",
           "median_price": 1775000.0,
           "listing_count": 25
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1762500.0,
+          "listing_count": 26
         }
       ]
     },
     "Port Chester-Rye": {
       "current": {
-        "listing_count": 42,
-        "median_price": 750000.0,
-        "avg_price": 729880.9285714285,
+        "listing_count": 39,
+        "median_price": 725000.0,
+        "avg_price": 721897.4102564103,
         "min_price": 75000.0,
         "max_price": 2800000.0,
         "median_ppsqft": 335.0,
-        "median_dom": 82.5
+        "median_dom": 82.0
       },
       "history": [
         {
@@ -2188,17 +2333,22 @@
           "date": "2026-11-22",
           "median_price": 750000.0,
           "listing_count": 42
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 725000.0,
+          "listing_count": 39
         }
       ]
     },
     "Rye City": {
       "current": {
-        "listing_count": 41,
-        "median_price": 2495000.0,
-        "avg_price": 2715036.56097561,
+        "listing_count": 40,
+        "median_price": 2545000.0,
+        "avg_price": 2815537.475,
         "min_price": 165000.0,
         "max_price": 9750000.0,
-        "median_ppsqft": 751.0,
+        "median_ppsqft": 775.5,
         "median_dom": 58.0
       },
       "history": [
@@ -2261,18 +2411,23 @@
           "date": "2026-11-22",
           "median_price": 2495000.0,
           "listing_count": 41
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 2545000.0,
+          "listing_count": 40
         }
       ]
     },
     "Rye Neck": {
       "current": {
-        "listing_count": 37,
-        "median_price": 678888.0,
-        "avg_price": 1328126.6756756757,
+        "listing_count": 36,
+        "median_price": 678444.0,
+        "avg_price": 1334880.1944444445,
         "min_price": 89000.0,
         "max_price": 15995000.0,
-        "median_ppsqft": 444.0,
-        "median_dom": 70.5
+        "median_ppsqft": 443.0,
+        "median_dom": 76.0
       },
       "history": [
         {
@@ -2334,18 +2489,23 @@
           "date": "2026-11-22",
           "median_price": 678888.0,
           "listing_count": 37
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 678444.0,
+          "listing_count": 36
         }
       ]
     },
     "Scarsdale": {
       "current": {
-        "listing_count": 92,
-        "median_price": 1150000.0,
-        "avg_price": 1713171.8152173914,
+        "listing_count": 84,
+        "median_price": 1095000.0,
+        "avg_price": 1735836.9761904762,
         "min_price": 160000.0,
         "max_price": 10999000.0,
-        "median_ppsqft": 491.0,
-        "median_dom": 67.0
+        "median_ppsqft": 493.0,
+        "median_dom": 74.0
       },
       "history": [
         {
@@ -2407,18 +2567,23 @@
           "date": "2026-11-22",
           "median_price": 1150000.0,
           "listing_count": 92
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 1095000.0,
+          "listing_count": 84
         }
       ]
     },
     "Somers": {
       "current": {
         "listing_count": 79,
-        "median_price": 685000.0,
-        "avg_price": 921137.5949367088,
+        "median_price": 699000.0,
+        "avg_price": 931845.1898734177,
         "min_price": 150000.0,
         "max_price": 9995000.0,
-        "median_ppsqft": 402.5,
-        "median_dom": 55.0
+        "median_ppsqft": 396.0,
+        "median_dom": 62.0
       },
       "history": [
         {
@@ -2480,18 +2645,23 @@
           "date": "2026-11-22",
           "median_price": 685000.0,
           "listing_count": 79
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 699000.0,
+          "listing_count": 79
         }
       ]
     },
     "Tarrytowns": {
       "current": {
-        "listing_count": 39,
+        "listing_count": 37,
         "median_price": 839000.0,
-        "avg_price": 1228174.3333333333,
+        "avg_price": 1334318.8918918918,
         "min_price": 195000.0,
-        "max_price": 3295000.0,
-        "median_ppsqft": 494.0,
-        "median_dom": 100.0
+        "max_price": 4400000.0,
+        "median_ppsqft": 536.0,
+        "median_dom": 83.0
       },
       "history": [
         {
@@ -2553,18 +2723,23 @@
           "date": "2026-11-22",
           "median_price": 839000.0,
           "listing_count": 39
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 839000.0,
+          "listing_count": 37
         }
       ]
     },
     "Tuckahoe": {
       "current": {
-        "listing_count": 50,
-        "median_price": 3935000.0,
-        "avg_price": 5676300.0,
+        "listing_count": 51,
+        "median_price": 3895000.0,
+        "avg_price": 5622843.137254902,
         "min_price": 885000.0,
         "max_price": 49995000.0,
         "median_ppsqft": 922.0,
-        "median_dom": 129.0
+        "median_dom": 137.0
       },
       "history": [
         {
@@ -2626,18 +2801,23 @@
           "date": "2026-11-22",
           "median_price": 3935000.0,
           "listing_count": 50
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 3895000.0,
+          "listing_count": 51
         }
       ]
     },
     "Valhalla": {
       "current": {
-        "listing_count": 12,
-        "median_price": 944000.0,
-        "avg_price": 973093.75,
-        "min_price": 599126.0,
+        "listing_count": 14,
+        "median_price": 819000.0,
+        "avg_price": 920508.9285714285,
+        "min_price": 475000.0,
         "max_price": 1355000.0,
         "median_ppsqft": 461.0,
-        "median_dom": 58.5
+        "median_dom": 56.0
       },
       "history": [
         {
@@ -2699,18 +2879,23 @@
           "date": "2026-11-22",
           "median_price": 944000.0,
           "listing_count": 12
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 819000.0,
+          "listing_count": 14
         }
       ]
     },
     "White Plains": {
       "current": {
-        "listing_count": 214,
-        "median_price": 507500.0,
-        "avg_price": 701197.5046728972,
+        "listing_count": 205,
+        "median_price": 500000.0,
+        "avg_price": 698726.9073170732,
         "min_price": 55000.0,
         "max_price": 4699000.0,
-        "median_ppsqft": 380.5,
-        "median_dom": 61.0
+        "median_ppsqft": 380.0,
+        "median_dom": 68.0
       },
       "history": [
         {
@@ -2772,18 +2957,23 @@
           "date": "2026-11-22",
           "median_price": 507500.0,
           "listing_count": 214
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 500000.0,
+          "listing_count": 205
         }
       ]
     },
     "Yonkers": {
       "current": {
-        "listing_count": 512,
-        "median_price": 434999.5,
-        "avg_price": 551260.494140625,
+        "listing_count": 498,
+        "median_price": 425000.0,
+        "avg_price": 545418.1987951808,
         "min_price": 49000.0,
         "max_price": 3500000.0,
-        "median_ppsqft": 313.0,
-        "median_dom": 75.0
+        "median_ppsqft": 312.0,
+        "median_dom": 81.0
       },
       "history": [
         {
@@ -2845,18 +3035,23 @@
           "date": "2026-11-22",
           "median_price": 434999.5,
           "listing_count": 512
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 425000.0,
+          "listing_count": 498
         }
       ]
     },
     "Yorktown": {
       "current": {
-        "listing_count": 79,
+        "listing_count": 71,
         "median_price": 739900.0,
-        "avg_price": 888609.1518987342,
+        "avg_price": 883622.8732394367,
         "min_price": 164000.0,
         "max_price": 3495000.0,
         "median_ppsqft": 405.5,
-        "median_dom": 67.0
+        "median_dom": 74.0
       },
       "history": [
         {
@@ -2918,6 +3113,11 @@
           "date": "2026-11-22",
           "median_price": 739900.0,
           "listing_count": 79
+        },
+        {
+          "date": "2026-11-29",
+          "median_price": 739900.0,
+          "listing_count": 71
         }
       ]
     }
